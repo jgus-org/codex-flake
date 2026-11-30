@@ -109,6 +109,10 @@
                     grep -Fq 'test result: ok. 5 passed; 0 failed;' shell-environment-tests.log
                   '';
                   doCheck = true;
+                  env = (oldAttrs.env or { }) // {
+                    CODEX_BUILD_COMMIT = pin.sourceRev;
+                    STABLE_GIT_COMMIT = pin.sourceRev;
+                  };
                   patches = (oldAttrs.patches or [ ]) ++ [ (shellPatchFor pin.version) ];
                   postPatch = (oldAttrs.postPatch or "") + ''
                     cat ${./tests/shell-environment.rs} >> shell-command/src/shell_detect.rs

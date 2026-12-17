@@ -1,8 +1,8 @@
 # Auto-managed by `nix run .#update-version`. Manual edits will be overwritten by the next bump.
 {
-  cargoHash = "sha256-djG9FMcOASdj817K+L/IXQdiMhFHh0NJZaE/TrnmnjU=";
-  sourceHash = "sha256-LKMtupZo+jW1wm+xZQYoWH6YUeEil71sVrdVUQDe1fo=";
-  sourceRev = "e238de1bcd1053af0d24da373a37391f5dd4df63";
+  cargoHash = "sha256-04d5sl4HaCT4Qc9GVxOcDHSEAgT0iFcOf51f7//sJ3Y=";
+  sourceHash = "sha256-3YcoWIAsWeMWT645i5bRtEue12LJYiDxYy0mMOvbxjQ=";
+  sourceRev = "9480ec100c3edee9fc69172e8e80a4730444094d";
   v8 = {
     archive = {
       aarch64-darwin = "sha256-pKVIREStS18Q3HvtFBI23Z2+q/IAbRRSDxm5NdTbQic=";
@@ -16,5 +16,5 @@
     };
     version = "152.2.0";
   };
-  version = "0.175.0";
+  version = "0.168.0";
 }
